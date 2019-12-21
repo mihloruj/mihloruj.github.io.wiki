@@ -79,3 +79,16 @@
 **A53**
 
 ![](https://github.com/mihloruj/mihloruj.github.io/blob/master/6.2.png)
+
+
+* [ER-диаграмма потоков](https://github.com/mihloruj/mihloruj.github.io/blob/master/потоки.txt)
+
+![](https://github.com/mihloruj/mihloruj.github.io/blob/master/потоки.png)
+
+* [ER-диаграмма ролей](https://github.com/mihloruj/mihloruj.github.io/blob/master/роли.txt)
+
+![](https://github.com/mihloruj/mihloruj.github.io/blob/master/роль.png)
+
+* [ER-диаграмма модулей](https://github.com/mihloruj/mihloruj.github.io/blob/master/модули.txt)
+
+![](https://github.com/mihloruj/mihloruj.github.io/blob/master/модули.png)
